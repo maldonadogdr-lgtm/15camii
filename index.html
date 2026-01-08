@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Invitación XV</title>
+  <style>
+    :root{
+      --bg1:#0b0f14;
+      --bg2:#111827;
+      --card: rgba(255,255,255,.06);
+      --border: rgba(255,255,255,.12);
+      --text: rgba(255,255,255,.92);
+      --muted: rgba(255,255,255,.70);
+      --silver1:#cfd6df;
+      --silver2:#8f98a6;
+      --green1:#22c55e;
+      --green2:#0ea5a4; /* petróleo/teal */
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(1200px 600px at 20% 10%, rgba(207,214,223,.12), transparent 55%),
+        radial-gradient(900px 500px at 80% 20%, rgba(34,197,94,.10), transparent 55%),
+        radial-gradient(800px 500px at 70% 90%, rgba(14,165,164,.10), transparent 55%),
+        linear-gradient(180deg, var(--bg1), var(--bg2));
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      padding:28px 14px;
+    }
+    .wrap{width:min(920px,100%)}
+
+    .hero{
+      border:1px solid var(--border);
+      background: linear-gradient(135deg, rgba(207,214,223,.10), rgba(34,197,94,.06), rgba(14,165,164,.06));
+      border-radius:22px;
+      padding:26px 18px;
+      box-shadow: 0 18px 50px rgba(0,0,0,.35);
+      position:relative;
+      overflow:hidden;
+    }
+    .badge{
+      display:inline-flex;
+      gap:10px;
+      align-items:center;
+      font-weight:600;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+      font-size:.78rem;
+      color:var(--muted);
+    }
+    .dot{
+      width:10px;height:10px;border-radius:999px;
+      background: linear-gradient(90deg, var(--silver1), var(--green1), var(--green2));
+      box-shadow: 0 0 18px rgba(34,197,94,.25);
+    }
+    h1{
+      margin:12px 0 6px;
+      font-size: clamp(2.1rem, 4vw, 3rem);
+      line-height:1.05;
+    }
+    .sub{
+      margin:0;
+      color:var(--muted);
+      font-size:1.02rem;
+      line-height:1.4;
+    }
+
+    .grid{
+      margin-top:18px;
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:14px;
+    }
+    @media (min-width: 860px){
+      .grid{grid-template-columns: 1.2fr .8fr;}
+    }
+
+    .card{
+      border:1px solid var(--border);
+      background: var(--card);
+      border-radius:18px;
+      padding:16px;
+      backdrop-filter: blur(10px);
+    }
+
+    .section-title{
+      margin:0 0 10px;
+      font-weight:700;
+      letter-spacing:.02em;
+      display:flex;
+      align-items:center;
+      gap:10px;
+    }
+    .pill{
+      font-size:.78rem;
+      padding:4px 10px;
+      border-radius:999px;
+      border:1px solid var(--border);
+      color:var(--muted);
+    }
+
+    /* Tarjeta “Diamonds / reservar colores” */
+    .reserve{
+      border:1px solid rgba(207,214,223,.25);
+      background: linear-gradient(135deg, rgba(207,214,223,.14), rgba(34,197,94,.10), rgba(14,165,164,.10));
+    }
+    .reserve strong{ color:var(--text); }
+
+    .colors{
+      margin:10px 0 0;
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+    }
+    .chip{
+      padding:7px 10px;
+      border-radius:999px;
+      border:1px solid var(--border);
+      background: rgba(0,0,0,.18);
+      font-size:.9rem;
+      color:var(--muted);
+      user-select:none;
+    }
+    .chip.silver{
+      color:rgba(255,255,255,.92);
+      border-color: rgba(207,214,223,.30);
+    }
+    .chip.green{
+      color:rgba(255,255,255,.92);
+      border-color: rgba(34,197,94,.30);
+    }
+    .chip.petrol{
+      color:rgba(255,255,255,.92);
+      border-color: rgba(14,165,164,.35);
+    }
+
+    .footer{
+      margin-top:14px;
+      text-align:center;
+      color:var(--muted);
+      font-size:.92rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div class="badge"><span class="dot"></span> Invitación digital</div>
+      <h1>XV AÑOS</h1>
+      <p class="sub">
+        Estás invitado/a a compartir una noche inolvidable ✨
+      </p>
+
+      <div class="grid">
+        <!-- ✅ CUADRO “DIAMONDS” ARRIBA DE TODO -->
+        <div class="card reserve">
+          <div class="section-title">
+            Reservá tu color
+            <span class="pill">Dress code</span>
+          </div>
+
+          <p class="sub" style="margin-top:0">
+            Por favor, <strong>reservar</strong> estos colores para la cumpleañera y su mesa principal:
+          </p>
+
+          <div class="colors">
+            <span class="chip silver">Plateado / Gris</span>
+            <span class="chip green">Verde (todos sus tonos)</span>
+            <span class="chip petrol">Incluido verde petróleo</span>
+          </div>
+
+          <p class="sub" style="margin:12px 0 0">
+            Si elegís otro look, ¡sos libre! Pero evitá esos tonos para no repetir 💚
+          </p>
+        </div>
+
+        <!-- INFO GENERAL -->
+        <div class="card">
+          <div class="section-title">
+            Detalles
+            <span class="pill">completá acá</span>
+          </div>
+          <p class="sub" style="margin-top:0">
+            Acá van los datos del evento (fecha, hora, lugar, mapa, confirmación, alias, etc.).
+            <br><br>
+            Si querés, te lo dejo igual al repo anterior con:
+            calendario + maps + confirmar asistencia + alias + música.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      Hecho con 💫 — Invitación XV
+    </div>
+  </div>
+</body>
+</html>
